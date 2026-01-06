@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>Shanghai Zhifu Chemical Technology Co., Ltd. | Rubber &amp; Plastic Materials</title>
+<style>
+
+    :root{
+      --gold:#b08d57;
+      --gold2:#d7b37a;
+      --ink:#101214;
+      --muted:#6a6f7a;
+      --bg:#fbfaf7;
+      --surface:#ffffff;
+      --line:rgba(176,141,87,.18);
+      --shadow:0 28px 70px rgba(16,18,20,.10);
+      --shadow2:0 10px 28px rgba(16,18,20,.08);
+      --radius:20px;
+      --radius-sm:14px;
+      --wrap:1120px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color:var(--ink);
+      background:
+        radial-gradient(900px 380px at 12% 8%, rgba(215,179,122,.20), transparent 60%),
+        radial-gradient(900px 380px at 88% 12%, rgba(176,141,87,.14), transparent 62%),
+        linear-gradient(180deg, #fff, var(--bg));
+      line-height:1.7;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    a{color:inherit}
+    .wrap{max-width:var(--wrap); margin:0 auto; padding:0 20px;}
+    .muted{color:var(--muted)}
+    .section{padding:74px 0;}
+    /* The English page uses <section> blocks without the .section class.
+       Add default spacing for sections to avoid a crowded layout. */
+    section{padding:74px 0;}
+    .section.alt{
+      background:
+        radial-gradient(900px 380px at 80% 10%, rgba(215,179,122,.18), transparent 62%),
+        linear-gradient(180deg, #fff, #faf7f2);
+      border-top:1px solid rgba(176,141,87,.10);
+      border-bottom:1px solid rgba(176,141,87,.10);
+    }
+
+    /* Header */
+    header{
+      position:sticky; top:0; z-index:50;
+      background:rgba(255,255,255,.78);
+      backdrop-filter: blur(10px);
+      border-bottom:1px solid rgba(176,141,87,.14);
+    }
+    .topbar{
+      display:flex; align-items:center; justify-content:space-between; gap:14px;
+      padding:14px 0;
+    }
+    .brand{display:flex; align-items:center; gap:12px; min-width:0;}
+    .brand img{
+      width:44px; height:44px; border-radius:12px;
+      background:#fff;
+      border:1px solid rgba(176,141,87,.22);
+      box-shadow:0 8px 24px rgba(176,141,87,.12);
+      object-fit:contain;
+      padding:6px;
+    }
+    .brand .name{font-weight:900; letter-spacing:.2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+    .brand .sub{font-size:12px; color:var(--muted);}
+
+    nav{display:flex; align-items:center; gap:14px; flex-wrap:wrap;}
+    nav a{
+      text-decoration:none;
+      font-weight:680;
+      font-size:14px;
+      padding:8px 10px;
+      border-radius:999px;
+      color:rgba(16,18,20,.78);
+      transition: all .18s ease;
+    }
+    nav a:hover{
+      background:rgba(176,141,87,.10);
+      color:rgba(16,18,20,.95);
+    }
+    .nav-cta{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:9px 14px;
+      border-radius:999px;
+      background:linear-gradient(135deg, var(--gold), var(--gold2));
+      color:#fff;
+      box-shadow:0 14px 30px rgba(176,141,87,.22);
+      border:1px solid rgba(255,255,255,.25);
+    }
+    .nav-cta:hover{transform: translateY(-1px);}
+
+    /* Hero */
+    .hero{
+      position:relative;
+      padding:72px 0 64px;
+      color:#fff;
+      background:
+        linear-gradient(90deg, rgba(14,15,18,.55), rgba(176,141,87,.55)),
+        url("assets/lab.jpg") center/cover no-repeat;
+      overflow:hidden;
+    }
+    .hero:before{
+      content:"";
+      position:absolute; inset:-2px;
+      background:
+        radial-gradient(1200px 520px at 18% 22%, rgba(255,255,255,.14), transparent 62%),
+        radial-gradient(900px 420px at 78% 32%, rgba(215,179,122,.28), transparent 55%),
+        linear-gradient(180deg, rgba(0,0,0,.20), rgba(0,0,0,.45));
+      pointer-events:none;
+    }
+    .hero .wrap{position:relative; z-index:1;}
+    .hero-grid{
+      display:grid; gap:22px;
+      grid-template-columns: 1.25fr .75fr;
+      align-items:stretch;
+    }
+    .badge{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 12px;
+      border-radius:999px;
+      border:1px solid rgba(255,255,255,.30);
+      background:rgba(0,0,0,.18);
+      backdrop-filter: blur(6px);
+      font-size:12px;
+      letter-spacing:.2px;
+    }
+    .hero h1{
+      margin:12px 0 12px;
+      font-size:38px;
+      letter-spacing:.2px;
+      font-weight:900;
+    }
+    .hero p{margin:0; color:rgba(255,255,255,.92)}
+    .hero-actions{margin-top:18px; display:flex; gap:12px; flex-wrap:wrap;}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:11px 16px;
+      border-radius:999px;
+      font-weight:750;
+      text-decoration:none;
+      border:1px solid rgba(255,255,255,.30);
+      transition: all .18s ease;
+      backdrop-filter: blur(6px);
+    }
+    .btn.primary{
+      background:linear-gradient(135deg, var(--gold), var(--gold2));
+      border-color: rgba(255,255,255,.24);
+      box-shadow:0 16px 34px rgba(176,141,87,.28);
+      color:#fff;
+    }
+    .btn.ghost{
+      background:rgba(0,0,0,.18);
+      color:#fff;
+    }
+    .btn:hover{transform: translateY(-1px);}
+    .tags{margin-top:16px; display:flex; flex-wrap:wrap; gap:10px}
+    .tag{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:6px 12px;
+      border:1px solid rgba(255,255,255,.24);
+      border-radius:999px;
+      font-size:12px;
+      background:rgba(0,0,0,.16);
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-card{
+      border-radius:var(--radius);
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.18);
+      box-shadow:0 20px 60px rgba(0,0,0,.18);
+      padding:18px;
+      backdrop-filter: blur(10px);
+      display:flex; flex-direction:column; justify-content:space-between;
+      min-height: 100%;
+    }
+    .hero-card h3{margin:0 0 10px; font-size:14px; letter-spacing:.2px;}
+    .stats{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+    .stat{
+      padding:12px 12px;
+      border-radius:14px;
+      background:rgba(255,255,255,.10);
+      border:1px solid rgba(255,255,255,.16);
+    }
+    .stat .k{font-size:12px; opacity:.88}
+    .stat .v{font-size:16px; font-weight:900; margin-top:3px;}
+
+    /* Content */
+    .grid{display:grid; gap:22px;}
+    .g2{grid-template-columns:repeat(2,minmax(0,1fr));}
+    .g3{grid-template-columns:repeat(3,minmax(0,1fr));}
+    .card{
+      border:1px solid rgba(176,141,87,.14);
+      border-radius:var(--radius);
+      padding:22px;
+      background:var(--surface);
+      box-shadow:var(--shadow2);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    .card:hover{
+      transform: translateY(-2px);
+      box-shadow:var(--shadow);
+      border-color: rgba(176,141,87,.24);
+    }
+    .card-img{
+      width:100%;
+      height:170px;
+      object-fit:cover;
+      border-radius:16px;
+      margin-bottom:16px;
+      border:1px solid rgba(255,255,255,.6);
+      box-shadow:0 14px 40px rgba(16,18,20,.10);
+    }
+
+    .section-title{
+      display:flex; align-items:flex-end; justify-content:space-between; gap:14px;
+      margin-bottom:24px;
+    }
+    h2{
+      margin:0;
+      font-size:24px;
+      letter-spacing:.2px;
+      font-weight:900;
+      position:relative;
+      padding-left:12px;
+    }
+    h2:before{
+      content:"";
+      position:absolute;
+      left:0; top:4px; bottom:4px;
+      width:3px;
+      border-radius:999px;
+      background:linear-gradient(180deg, var(--gold2), var(--gold));
+    }
+    .subtitle{color:var(--muted); font-size:13px;}
+
+    ul{padding-left:18px;}
+    li{margin:8px 0;}
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:7px 12px;
+      border-radius:999px;
+      border:1px solid rgba(176,141,87,.18);
+      background:linear-gradient(180deg,#fff, #fbf7f0);
+      font-size:12px;
+      font-weight:750;
+    }
+
+    /* Footer */
+    footer{
+      border-top:1px solid rgba(176,141,87,.14);
+      padding:20px 0;
+      background:linear-gradient(180deg, #fff, #faf7f2);
+    }
+
+    /* Responsive */
+    .menu-btn{display:none;}
+    @media (max-width: 980px){
+      .hero-grid{grid-template-columns:1fr;}
+      nav{display:none;}
+      nav.open{display:flex; flex-direction:column; align-items:flex-start; gap:8px; padding:10px 0;}
+      .menu-btn{
+        display:inline-flex;
+        align-items:center; justify-content:center;
+        width:42px; height:42px;
+        border-radius:12px;
+        border:1px solid rgba(176,141,87,.18);
+        background:rgba(255,255,255,.7);
+        backdrop-filter: blur(10px);
+        cursor:pointer;
+      }
+    }
+    @media (max-width: 820px){
+      .g2,.g3{grid-template-columns:1fr;}
+      .hero h1{font-size:30px;}
+      .section{padding:56px 0;}
+      section{padding:56px 0;}
+    }
+
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <img src="assets/zhifu-logo.png" alt="ZHIFU Logo" />
+        <div style="min-width:0;">
+          <div class="name">上海智孚化工科技有限公司</div>
+          <div class="sub">Shanghai Zhifu Chemical Technology Co., Ltd.</div>
+        </div>
+      </div>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+
+      <nav id="nav">
+        <a href="#about">About</a>
+        <a href="#strength">Why Us</a>
+        <a href="#products">Products</a>
+        <a href="#applications">Applications</a>
+        <a href="#service">Service</a>
+        <a href="#compliance">Compliance</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get a Quote</a>
+        <a href="index.html" class="pill">中文</a>
+      </nav>
+    </div>
+  </div>
+</header>
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <span class="badge">Rubber & Plastics Materials Supplier</span>
+        <h1>Your long-term strategic partner to maximize customer value</h1>
+        <p>Right product recommendation ｜ Lower total cost ｜ Stable & timely supply</p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#products">View Product Outline</a>
+          <a class="btn ghost" href="#contact">Talk to Sales</a>
+        </div>
+
+        <div class="tags">
+          <span class="tag">Rubber additives</span>
+          <span class="tag">Functional aids</span>
+          <span class="tag">Technical support</span>
+          <span class="tag">Compliance ready</span>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div>
+          <h3>Company Snapshot</h3>
+          <div class="stats">
+            <div class="stat"><div class="k">Established</div><div class="v">2008</div></div>
+            <div class="stat"><div class="k">HQ</div><div class="v">Shanghai</div></div>
+            <div class="stat"><div class="k">Plants</div><div class="v">Qingdao / Ningbo</div></div>
+            <div class="stat"><div class="k">Status</div><div class="v">Active</div></div>
+          </div>
+        </div>
+        <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+          <a class="btn primary" href="#compliance">Request SDS/TDS</a>
+          <a class="btn ghost" href="index.html">中文</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about">
+<div class="wrap">
+<div class="section-title"><h2>About</h2><div class="subtitle">Established in 2008 ｜ HQ Shanghai ｜ Plants in Qingdao & Ningbo</div></div>
+<div class="card">
+<ul style="margin:0;padding-left:18px;">
+<li>Established in <b>2008</b>. Professional supplier &amp; service provider for rubber/plastic materials.</li><li>Unified Social Credit Code: 91310118682234305Y (Status: Active)</li>
+<li>Headquartered in <b>Shanghai</b>, with production sites in <b>Qingdao</b> and <b>Ningbo</b>.</li>
+<li>Products are widely used by customers worldwide and have earned strong reputation.</li>
+<li>Distributor of multiple overseas brands in China, delivering suitable products &amp; services to rubber/plastic manufacturers.</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="strength">
+<div class="wrap">
+<div class="section-title"><h2>Why Us</h2><div class="subtitle">From selection to delivery — long-term value</div></div>
+<div class="grid g3">
+<div class="card"><b>Service</b><div class="muted">Market information • Supplier evaluation • Stable &amp; timely supply</div></div>
+<div class="card"><b>Quality</b><div class="muted">Professional team • Reliable products • Complete support</div></div>
+<div class="card"><b>Global</b><div class="muted">Recommend the most suitable products &amp; services worldwide</div></div>
+</div>
+</div>
+</section>
+<section id="products">
+<div class="wrap">
+<div class="section-title"><h2>Products (Catalog Outline)</h2><div class="subtitle">Peroxide curing ｜ Base additives ｜ Functional aids ｜ Accelerators & antioxidants</div></div>
+<div class="grid g2">
+<div class="card">
+<img alt="Crosslinking system" class="card-img" src="assets/lab.jpg"/>
+<b>Peroxide &amp; Crosslinking System</b>
+<div class="muted">DCP • BIPB • Trigonox 101 • Anti-scorch • TAIC</div>
+</div>
+<div class="card">
+<img alt="Base materials" class="card-img" src="assets/pellets.jpg"/>
+<b>Base Materials</b>
+<div class="muted">Protective wax • Active ZnO • Stearic acid • EPDM compound accelerator</div>
+</div>
+<div class="card">
+<img alt="Functional additives" class="card-img" src="assets/lab.jpg"/>
+<b>Functional Additives</b>
+<div class="muted">Release • Mold cleaner • Anti-tack • Slip • Dispersants • Modifiers</div>
+</div>
+<div class="card">
+<img alt="Rubber &amp; others" class="card-img" src="assets/tires.jpg"/>
+<b>Rubber &amp; Others</b>
+<div class="muted">Isoprene rubber • Accelerators • Antioxidants</div>
+</div>
+</div>
+</div>
+</section>
+<section id="applications">
+<div class="wrap">
+<div class="section-title"><h2>Applications</h2><div class="subtitle">Automotive ｜ Footwear foaming ｜ Mats & molded parts</div></div>
+<div class="grid g3">
+<div class="card"><b>Automotive Parts</b><div class="muted">Seals, hoses, vibration-damping rubber parts</div></div>
+<div class="card"><b>Footwear Foaming</b><div class="muted">Sports shoe foaming midsole/outsole material systems</div></div>
+<div class="card"><b>Mats &amp; Rubber Products</b><div class="muted">Release, anti-tack, dispersion, surface improvement</div></div>
+</div>
+</div>
+</section>
+<section id="service">
+<div class="wrap">
+<div class="section-title"><h2>Service</h2><div class="subtitle">Market insight ｜ Supplier screening ｜ Stable supply</div></div>
+<div class="card">
+<ol style="margin:0;padding-left:18px;">
+<li>Collect market and product information.</li>
+<li>Screen and select qualified suppliers.</li>
+<li>Ensure stable and timely supply.</li>
+</ol>
+</div>
+</div>
+</section>
+<section id="compliance">
+<div class="wrap">
+<div class="section-title"><h2>Compliance Documents</h2><div class="subtitle">SDS / TDS / COA & compliance statements on request</div></div>
+<div class="card">
+<p class="muted" style="margin-top:0;">
+        Available upon request: SDS, TDS, COA, RoHS/REACH statements, origin certificates and other export documents.
+      </p>
+<div class="grid g3">
+<div class="card">SDS Download <br/><small class="muted">TODO</small></div>
+<div class="card">TDS Download <br/><small class="muted">TODO</small></div>
+<div class="card">COA / Traceability <br/><small class="muted">TODO</small></div>
+</div>
+</div>
+</div>
+</section>
+<section id="contact">
+<div class="wrap">
+<div class="section-title"><h2>Contact</h2><div class="subtitle">Contact sales for samples & quotation</div></div>
+<div class="grid g2">
+<div class="card">
+<b>Shanghai Zhifu Chemical Technology Co., Ltd.</b>
+<div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;"><a class="btn primary" href="mailto:305811420@qq.com">Email us</a><a class="btn ghost" href="tel:18802111178">Call</a></div><p class="muted" style="margin:10px 0 0;">
+          Address: Room 2316, Lianchuang International, No. 1088 Xinjinqiao Road, Pudong New Area, Shanghai, China<br/>
+          Postcode: 201206<br/>
+          Tel: +86 188 0211 1178<br/>
+          Email: 305811420@qq.com<br/>
+          Unified Social Credit Code: 91310118682234305Y<br/>
+          Status: Active (Operating)<br/>
+          Website/Store: No
+        </p>
+</div>
+<div class="card">
+<b>RFQ / Inquiry</b>
+<p class="muted" style="margin:10px 0 0;">TODO: form fields (product, application, dosage, issues, target performance)</p>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center;">
+<div>© <span id="y"></span> Shanghai Zhifu Chemical Technology Co., Ltd.</div>
+<div class="muted">Integrity • Dedication • Professionalism</div>
+</div>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</footer>
+
+<script>
+  (function(){
+    var btn = document.getElementById('menuBtn');
+    var nav = document.getElementById('nav');
+    if(!btn || !nav) return;
+    btn.addEventListener('click', function(){
+      nav.classList.toggle('open');
+    });
+  })();
+</script>
+
+</body>
+</html>
